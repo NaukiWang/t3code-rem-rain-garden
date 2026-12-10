@@ -4,6 +4,6 @@ T3 Code 双模主题。浅色是晨雾，深色是月光。输入框上方有冰
 
 ## 在 Windows 上安装
 
-1. 下载仓库中的 rem-rain-garden.json 和 rem-rain-garden.webp。
-2. 把两个文件一起放到 %USERPROFILE%\.t3\userdata\themes。
+1. 下载仓库中的 `rem-rain-garden.json` 和 `rem-rain-garden.webp`。
+2. 把两个文件一起放到 `%USERPROFILE%\.t3\userdata\themes`。
 3. 在 T3 Code 的「设置 → 外观」中选择「雷姆 · 雨后庭园」。外观模式选择「跟随系统」即可自动切换浅色和深色。
